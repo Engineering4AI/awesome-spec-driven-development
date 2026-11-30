@@ -108,6 +108,8 @@
 
 - [fspec](https://github.com/sengac/fspec) ![](https://img.shields.io/github/stars/sengac/fspec.svg?cacheSeconds=86400) - Gherkin-based spec system that auto-generates tests and links code to business rules.
 
+- [GABBE](https://github.com/andreibesleaga/GABBE) ![](https://img.shields.io/github/stars/andreibesleaga/GABBE.svg?cacheSeconds=86400) - Kit of skills, templates and guides for coding agents (Claude Code, Cursor, Copilot, Codex, Gemini and others): work goes spec, evals, tests, then code, through lifecycle phases that each end at a gate.
+
 - [Main spex](https://github.com/foreachpartners/main-spex) ![](https://img.shields.io/github/stars/foreachpartners/main-spex.svg?cacheSeconds=86400) - AI-first framework that turns specifications into verified code: plain YAML specs with acceptance criteria, agent skills for a PRD → spec → contract → implement → review → test workflow, and `spex check` / `spex coverage` commands that trace every criterion to its contract, code, and test.
 
 - [MoAI-ADK](https://github.com/modu-ai/moai-adk) ![](https://img.shields.io/github/stars/modu-ai/moai-adk.svg?cacheSeconds=86400) - Framework combining spec-first development, TDD, and AI agents for transparent development lifecycle.
