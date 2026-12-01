@@ -34,6 +34,8 @@
 
 - [adversarial-spec](https://github.com/zscole/adversarial-spec) ![](https://img.shields.io/github/stars/zscole/adversarial-spec.svg?cacheSeconds=86400) - Iteratively refines product specifications by facilitating a debate among multiple LLMs.
 
+- [AgentLock Harness](https://github.com/yjfkpyu/AgentLock-Harness) ![](https://img.shields.io/github/stars/yjfkpyu/AgentLock-Harness.svg?cacheSeconds=86400) - Zero-dependency Node.js guardrails for Claude Code, Codex, Gemini, Cursor & Copilot with lightweight 2-file `alh change` workflows (lazy `SPEC.md` crystallization), 5-layer doc-code anti-drift, 6-host rule compilation, offline Web UI, and token ablation eval.
+
 - [Archcore](https://github.com/archcore-ai/archcore) ![](https://img.shields.io/github/stars/archcore-ai/archcore.svg?cacheSeconds=86400) - Spec-driven development and context engineering for Claude Code, Cursor, Codex, and GitHub Copilot — backed by project context in Git.
 
 - [Cage](https://github.com/vitalik1921/cage) ![](https://img.shields.io/github/stars/vitalik1921/cage.svg?cacheSeconds=86400) - Deterministic contract harness for TypeScript that keeps specifications, implementations, tests, and agent review state in sync.
