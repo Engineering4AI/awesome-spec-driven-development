@@ -112,6 +112,8 @@
 
 - [MoAI-ADK](https://github.com/modu-ai/moai-adk) ![](https://img.shields.io/github/stars/modu-ai/moai-adk.svg?cacheSeconds=86400) - Framework combining spec-first development, TDD, and AI agents for transparent development lifecycle.
 
+- [NodFirst](https://github.com/kaylit/nodfirst) ![](https://img.shields.io/github/stars/kaylit/nodfirst.svg?cacheSeconds=86400) - Spec-driven development kit for any AI coding agent, with a Guided profile for people who do not write code: plain-language questions, a saved copy at every approval, and the agent waits for your nod before each step.
+
 - [one-man-startup](https://github.com/Fadi88/one-man-startup) ![](https://img.shields.io/github/stars/Fadi88/one-man-startup.svg?cacheSeconds=86400) - GitHub template that gives AI coding agents the roles of a software team: numbered requirements written before building, a Definition of Ready gate, test-first development, independent QA and approval before release.
 
 - [ouroboros](https://github.com/Q00/ouroboros) ![](https://img.shields.io/github/stars/Q00/ouroboros.svg?cacheSeconds=86400) - Local-first Agent OS that wraps Claude Code, Codex CLI, and other coding agents in a replayable Seed → Ledger → Runtime contract, driven by an interview → seed → execute → evaluate → evolve workflow loop.
