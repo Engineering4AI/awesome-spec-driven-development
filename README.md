@@ -124,6 +124,8 @@
 
 - [skills](https://github.com/mattpocock/skills) ![](https://img.shields.io/github/stars/mattpocock/skills.svg?cacheSeconds=86400) - Composable engineering skills including PRD/spec, planning, TDD, and architecture workflows for AI-assisted development.
 
+- [spec-driven-template](https://github.com/asad-haider/spec-driven-template) ![](https://img.shields.io/github/stars/asad-haider/spec-driven-template.svg?cacheSeconds=86400) - Clone-and-go GitHub template that drives Claude Code, Codex, and OpenCode through a spec-first build: a gated bootstrap interview, a researched stack decision recorded as an ADR, enforced anti-slop coding and testing standards, and one verified slice at a time.
+
 - [SpecKit Companion pipeline](https://github.com/alfredoperez/speckit-companion/tree/main/speckit-extension) ![](https://img.shields.io/github/stars/alfredoperez/speckit-companion.svg?cacheSeconds=86400) - Configurable layer on top of [Spec Kit](https://github.com/github/spec-kit) rather than a replacement for it. Its commands are assembled from composable nodes, so one config file attaches your own steps at any point, swaps document templates and re-routes the size decision, and a build writes the pipeline you configured. Records each run to plain JSON for live progress and resume, folds small changes onto a shorter path, and keeps optional capability-scoped specs that outlive the feature that created them.
 
 - [spectoflow](https://github.com/georgesmomo/spectoflow) ![](https://img.shields.io/github/stars/georgesmomo/spectoflow.svg?cacheSeconds=86400) - Agent-agnostic, zero-dependency npm framework for spec-driven development with a real-time local dashboard; works with Claude Code, Codex, Cursor, Gemini CLI, Copilot CLI and Kiro.
