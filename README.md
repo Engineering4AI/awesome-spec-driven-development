@@ -138,6 +138,8 @@
 
 ## IDE & Editor Integrations
 
+- [specli](https://github.com/getspecli/specli) ![](https://img.shields.io/github/stars/getspecli/specli.svg?cacheSeconds=86400) - Local, single-binary viewer and editor for spec files in the browser (Markdown, OpenAPI, AsyncAPI, PlantUML, Mermaid, BPMN, Gherkin and more), with diffs against the last commit, task progress, live reload, and `specli lint` for CI.
+
 - [Frame](https://github.com/kaanozhan/Frame) ![](https://img.shields.io/github/stars/kaanozhan/Frame.svg?cacheSeconds=86400) - Desktop agentic development environment for Claude Code and Codex CLI with a built-in spec → plan → tasks → implement workflow, where each spec records an `outcome.md` of what actually shipped and becomes durable, git-versioned project context for future agent sessions.
 
 - [Kiro](https://github.com/kirodotdev/Kiro) ![](https://img.shields.io/github/stars/kirodotdev/Kiro.svg?cacheSeconds=86400) - Agentic IDE for spec-driven development from prototype to production with natural language coding.
