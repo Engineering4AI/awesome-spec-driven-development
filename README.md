@@ -190,6 +190,8 @@
 
 - [Spec Kitty](https://github.com/Priivacy-ai/spec-kitty) ![](https://img.shields.io/github/stars/Priivacy-ai/spec-kitty.svg?cacheSeconds=86400) - AI development dashboard and workflow automation platform for spec-driven development.
 
+- [swfactory](https://github.com/MarianodelRio/swfactory) ![](https://img.shields.io/github/stars/MarianodelRio/swfactory.svg?cacheSeconds=86400) - Local software factory on Orca: an agent writes a design with acceptance criteria and stops for your approval, then each task is built in its own worktree, every criterion gets recorded evidence, reviews run, and a pull request opens for you to merge. A live board shows and steers features and tasks. Claude Code and Codex. MIT.
+
 - [Taskhold](https://taskhold.com/?ref=awesome-spec-driven-development) - Hosted task list shared by you and your coding agents over MCP: agents plan each task in steps, report live progress and block with a question when they need you, so the task layer of a spec-driven flow stays visible on one live board.
 
 - [taskmaster](https://github.com/eyaltoledano/claude-task-master) ![](https://img.shields.io/github/stars/eyaltoledano/claude-task-master.svg?cacheSeconds=86400) - Task management system for AI-driven development that parses PRDs and orchestrates implementation workflows.
