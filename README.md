@@ -92,7 +92,7 @@
 
 - [AI Unified Process](https://github.com/AI-Unified-Process/marketplace) ![](https://img.shields.io/github/stars/AI-Unified-Process/marketplace.svg?cacheSeconds=86400) - Requirements-first methodology inspired by the Rational Unified Process, with Skill plugins that go from requirements and use case specs to code and tests with full traceability. See [unifiedprocess.ai](https://unifiedprocess.ai).
 
-- [AI-Driven Dev](https://github.com/ai-driven-dev/framework) ![](https://img.shields.io/github/stars/ai-driven-dev/framework.svg?cacheSeconds=86400) - French open-source framework that standardizes AI coding workflows for high-quality code with fewer tokens on modern and legacy stacks.
+- [AI-Driven Dev](https://github.com/ai-driven-dev/framework) ![](https://img.shields.io/github/stars/ai-driven-dev/framework.svg?cacheSeconds=86400) - AI-Driven Development framework that helps engineering teams go from idea to draft pull request. It applies harness engineering to carry project context and standardize delivery across AI coding tools in new and legacy codebases.
 
 - [BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD) ![](https://img.shields.io/github/stars/bmad-code-org/BMAD-METHOD.svg?cacheSeconds=86400) - Breakthrough Method for AI-driven Agile Development, providing a modular framework for agile AI workflows.
 
