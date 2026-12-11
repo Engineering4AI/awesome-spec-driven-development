@@ -170,6 +170,8 @@
 
 - [Aide](https://github.com/ragnarwestad/aide) ![](https://img.shields.io/github/stars/ragnarwestad/aide.svg?cacheSeconds=86400) - Skills for Claude Code, Codex, OpenCode and GitHub Copilot that write each change as a four-file Markdown spec before implementing it test-first, and a local dashboard that queues specs across projects and runs create, analyze, implement and archive headless, merging only once the project's tests pass on the merged result.
 
+- [CodeMySpec](https://github.com/Code-My-Spec/workflow) ![](https://img.shields.io/github/stars/Code-My-Spec/workflow.svg?cacheSeconds=86400) - Open source loop that runs coding agents one story at a time through build, certification, review, demo, approval and CI.
+
 - [Frink](https://github.com/benord-labs/frink) ![](https://img.shields.io/github/stars/benord-labs/frink.svg?cacheSeconds=86400) - Desktop-first, open-source (MIT) application for running parallel agents, and multi-step custom workflows triggered by schedules, webhooks or events from tools like Linear and Sentry, across your already-used providers.
 
 - [GraphCode](https://github.com/scgopi/GraphCode) ![](https://img.shields.io/github/stars/scgopi/GraphCode.svg?cacheSeconds=86400) - Arranges coding-agent sessions into a graph of loops: a goal-based loop ends when its shell predicate exits 0, and hand-off, message, or spawn edges fire unattended.
