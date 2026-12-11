@@ -22,6 +22,8 @@
 
 - [What Is Spec-Driven Development? A Practitioner's Guide](https://felipefontoura.com/articles/what-is-spec-driven-development) - Practitioner guide to SDD: what a spec is, the four pillars, the EARS format, a full worked spec, and when to skip it.
 
+-  [What is spec-driven development?](https://specpilot.dev/why-sdd) - The five-step workflow, an example spec, how SDD differs from vibe coding and TDD, and a table of SDD tools.
+
 ## Standards
 
 - [agents.md](https://github.com/agentsmd/agents.md) ![](https://img.shields.io/github/stars/agentsmd/agents.md.svg?cacheSeconds=86400) - Markdown-based specification format for defining AI agent behaviors and capabilities.
@@ -189,6 +191,8 @@
 - [RailWarden](https://github.com/advaith-1212/railwarden) ![](https://img.shields.io/github/stars/advaith-1212/railwarden.svg?cacheSeconds=86400) - Deterministic execution and integration control plane for approved multi-agent work: turns plans into dependency-aware isolated work packages, records validation evidence, and gates integration.
 
 - [Spec Kitty](https://github.com/Priivacy-ai/spec-kitty) ![](https://img.shields.io/github/stars/Priivacy-ai/spec-kitty.svg?cacheSeconds=86400) - AI development dashboard and workflow automation platform for spec-driven development.
+
+- [SpecPilot](https://github.com/girishr/specpilot) ![](https://img.shields.io/github/stars/girishr/specpilot.svg?cacheSeconds=86400) - Open-source (MIT) CLI and local App: a project-wide .specs/ folder, a task board with a Review lane and a local MCP for the agent you already use.
 
 - [Taskhold](https://taskhold.com/?ref=awesome-spec-driven-development) - Hosted task list shared by you and your coding agents over MCP: agents plan each task in steps, report live progress and block with a question when they need you, so the task layer of a spec-driven flow stays visible on one live board.
 
