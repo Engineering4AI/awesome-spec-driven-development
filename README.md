@@ -36,6 +36,8 @@
 
 - [Archcore](https://github.com/archcore-ai/archcore) ![](https://img.shields.io/github/stars/archcore-ai/archcore.svg?cacheSeconds=86400) - Spec-driven development and context engineering for Claude Code, Cursor, Codex, and GitHub Copilot — backed by project context in Git.
 
+- [AskedNotTrained](https://github.com/radelqui/asked-not-trained) ![](https://img.shields.io/github/stars/radelqui/asked-not-trained.svg?cacheSeconds=86400) - Code gate that holds an agent's task card to the owner's literal request: a judge model answers ON-SPEC, OFF-SPEC or UNCLEAR with the failing line, and a client hook blocks writes until the card is on-spec. AGPL v3, a fork of GeneralStaff.
+
 - [Cage](https://github.com/vitalik1921/cage) ![](https://img.shields.io/github/stars/vitalik1921/cage.svg?cacheSeconds=86400) - Deterministic contract harness for TypeScript that keeps specifications, implementations, tests, and agent review state in sync.
 
 - [Cascade V3](https://github.com/nodaysidle/nodaysidle-cascade-v3) ![](https://img.shields.io/github/stars/nodaysidle/nodaysidle-cascade-v3.svg?cacheSeconds=86400) - Compiles a software idea into five locked markdown contracts (PRD, ARD, TRD, TASKS, AGENTS) with stable IDs.
