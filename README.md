@@ -30,6 +30,8 @@
 
 - [FPF](https://github.com/ailev/FPF) ![](https://img.shields.io/github/stars/ailev/FPF.svg?cacheSeconds=86400) - First Principles Framework - Rigorous specification framework for modeling systems, methods, and knowledge with auditable assurance levels and machine-readable patterns.
 
+- [TASKS.md](https://github.com/taskade/tasks.md) ![](https://img.shields.io/github/stars/taskade/tasks.md.svg?cacheSeconds=86400) - Open Markdown format for the build ledger a coding agent keeps: each clause of the request with its state, the decisions and exclusions, and the evidence that each built clause works.
+
 ## Specification Tools
 
 - [adversarial-spec](https://github.com/zscole/adversarial-spec) ![](https://img.shields.io/github/stars/zscole/adversarial-spec.svg?cacheSeconds=86400) - Iteratively refines product specifications by facilitating a debate among multiple LLMs.
