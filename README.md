@@ -100,6 +100,8 @@
 
 - [claude-codepro](https://github.com/maxritter/claude-codepro) ![](https://img.shields.io/github/stars/maxritter/claude-codepro.svg?cacheSeconds=86400) - Professional development system combining spec-driven development, TDD, and automated quality enforcement.
 
+- [codalio-blueprint](https://github.com/codalio/codalio-blueprint) ![](https://img.shields.io/github/stars/codalio/codalio-blueprint.svg?cacheSeconds=86400) Plan-then-review skill pack for Claude Code, Codex, Cursor, Gemini CLI and Antigravity: writes a PRD, MVP scope and GTM plan before coding, then reviews the result for security, performance, regression risk and missing tests. 
+
 - [colign](https://github.com/colign/colign) ![](https://img.shields.io/github/stars/colign/colign.svg?cacheSeconds=86400) - Collaborative spec-driven development platform for teams to discuss, write, review, and implement specs with AI.
 
 - [Consort](https://github.com/databricks-solutions/consort) ![](https://img.shields.io/github/stars/databricks-solutions/consort.svg?cacheSeconds=86400) - Spec-first, test-driven agent framework from Databricks that builds transactional apps on live Lakebase Postgres branches, with a deterministic orchestrator, human-approval gates, and immutable tests.
