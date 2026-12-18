@@ -14,6 +14,8 @@
 
 - [Internal tool blueprints](https://github.com/samclaassen/internal-tool-blueprints) - 37 worked example specs for internal business tools (data model, numbered rules with worked examples, seed data, phased prompts and acceptance checks), 13 of them build-tested with the spec gaps each build exposed.
 
+- [Requirement coverage vs test coverage](https://postcodeengineering.com/requirement-coverage/) - Why test coverage misses unimplemented acceptance criteria, and how to measure requirement coverage deterministically without an LLM. (Chinese)
+
 - [Spec-Driven Development: the book](https://github.com/felipefontoura/spec-driven-development-book) - Free open book on SDD with AI agents (EN, pt-BR), with an SDD kit for Claude Code.
 
 - [Spec-first development: brainstorm, spec, plan, implement](https://aiarch.dev/workflows/spec-first-development) - Workflow for writing the spec before an agent codes, with the artifact each step produces, common pitfalls, and an as-built example from the author's own repo.
@@ -21,6 +23,8 @@
 - [The ticket is the thinking](https://waldo.vanderlore.de/blog/spec-driven-development/) - Practitioner post on treating every task, bug and finding as a spec, so a kanban board becomes a knowledge system that compounds.
 
 - [What Is Spec-Driven Development? A Practitioner's Guide](https://felipefontoura.com/articles/what-is-spec-driven-development) - Practitioner guide to SDD: what a spec is, the four pillars, the EARS format, a full worked spec, and when to skip it.
+
+-  [What is spec-driven development?](https://specpilot.dev/why-sdd) - The five-step workflow, an example spec, how SDD differs from vibe coding and TDD, and a table of SDD tools.
 
 ## Standards
 
@@ -30,11 +34,17 @@
 
 - [FPF](https://github.com/ailev/FPF) ![](https://img.shields.io/github/stars/ailev/FPF.svg?cacheSeconds=86400) - First Principles Framework - Rigorous specification framework for modeling systems, methods, and knowledge with auditable assurance levels and machine-readable patterns.
 
+- [TASKS.md](https://github.com/taskade/tasks.md) ![](https://img.shields.io/github/stars/taskade/tasks.md.svg?cacheSeconds=86400) - Open Markdown format for the build ledger a coding agent keeps: each clause of the request with its state, the decisions and exclusions, and the evidence that each built clause works.
+
 ## Specification Tools
 
 - [adversarial-spec](https://github.com/zscole/adversarial-spec) ![](https://img.shields.io/github/stars/zscole/adversarial-spec.svg?cacheSeconds=86400) - Iteratively refines product specifications by facilitating a debate among multiple LLMs.
 
+- [AI-DLC templates](https://github.com/OrgSignals/ai-dlc-templates) ![](https://img.shields.io/github/stars/OrgSignals/ai-dlc-templates.svg?cacheSeconds=86400) - Markdown templates for teams that build with coding agents: living PRD, decision record, technical spec with acceptance criteria and out-of-scope list, approval-gate checklist, agent handoff, PR intent review, test plan from spec and release feedback, plus setup lines for CLAUDE.md, Cursor rules and AGENTS.md.
+
 - [Archcore](https://github.com/archcore-ai/archcore) ![](https://img.shields.io/github/stars/archcore-ai/archcore.svg?cacheSeconds=86400) - Spec-driven development and context engineering for Claude Code, Cursor, Codex, and GitHub Copilot — backed by project context in Git.
+
+- [As-Agreed](https://github.com/as-agreed/as-agreed) ![](https://img.shields.io/github/stars/as-agreed/as-agreed.svg?cacheSeconds=86400) - Turns the terms of a task (limits, dates, must-nots) into a record a person confirms, then checks every term by code at the agent hand-offs you bind it to. Calls you do not bind are not checked. Writes a local, unsigned receipt per checked call, with a verdict for each term.
 
 - [Cage](https://github.com/vitalik1921/cage) ![](https://img.shields.io/github/stars/vitalik1921/cage.svg?cacheSeconds=86400) - Deterministic contract harness for TypeScript that keeps specifications, implementations, tests, and agent review state in sync.
 
@@ -64,6 +74,8 @@
 
 - [openspec-scaffold](https://github.com/ciliyun007/openspec-scaffold) ![](https://img.shields.io/github/stars/ciliyun007/openspec-scaffold.svg?cacheSeconds=86400) - CLI that writes the four OpenSpec change files (proposal, spec, design, tasks) for you.
 
+- [punchtape](https://github.com/neurophant/punchtape) ![](https://img.shields.io/github/stars/neurophant/punchtape.svg?cacheSeconds=86400) - External state machine that locks your words as demands, has the agent write checks beside the code, and seals the finish with a checksum only when the machine's own runs pass. Any agent, offline, MIT. 
+
 - [quint-code](https://github.com/m0n0x41d/quint-code) ![](https://img.shields.io/github/stars/m0n0x41d/quint-code.svg?cacheSeconds=86400) - Structured reasoning framework for AI coding tools implementing hypothesis-driven spec development with automated design rationale records.
 
 - [reqlan](https://github.com/littletuna4/reqlan) ![](https://img.shields.io/github/stars/littletuna4/reqlan.svg?cacheSeconds=86400) - Language for a requirements graph next to the code: named `.rq` ideas, LSP, links to symbols and tests, MCP for agents.
@@ -71,6 +83,8 @@
 - [Reqode](https://reqode.com) - Connects branch-aware requirements, architecture, code, and tests, with MCP context and Findings for external coding and QA agents.
 
 - [Shotgun](https://github.com/shotgun-sh/shotgun) ![](https://img.shields.io/github/stars/shotgun-sh/shotgun.svg?cacheSeconds=86400) - Codebase-aware spec writing tool that keeps AI coding agents on track.
+
+- [SignalsAI](https://orgsignals.com/?ref=awesome-spec-driven-development) - Shared workspace where product, engineering, QA and an AI agent turn an idea into recorded decisions, a PRD, specs and units behind human approval gates, then hand that approved context to each developer's own coding agent (Claude Code, Cursor, Codex) and review the PR against it. Implements the open AI-DLC methodology.
 
 - [spec-driver](https://github.com/davidlee/spec-driver) ![](https://img.shields.io/github/stars/davidlee/spec-driver.svg?cacheSeconds=86400) - Reimagines specs as evergreen truth systems that emit deltas to conform code to vision.
 
@@ -84,6 +98,8 @@
 
 - [vibe-coding-prompt-template](https://github.com/KhazP/vibe-coding-prompt-template) ![](https://img.shields.io/github/stars/KhazP/vibe-coding-prompt-template.svg?cacheSeconds=86400) - Staged prompts and a CLI that produce a PRD, a technical design, and AGENTS.md before implementation begins.
 
+- [Workplan Studio](https://stitchlabai.space/workplan-studio) - Converts mobile app workplans into milestone specifications, draft EARS acceptance criteria and handoff files for coding agents. Free first-milestone preview; full access is paid.
+
 ## Development Frameworks
 
 - [Adaptive Agentic SDD](https://github.com/seok-jun/adaptive-agentic-sdd) ![](https://img.shields.io/github/stars/seok-jun/adaptive-agentic-sdd.svg?cacheSeconds=86400) - Risk-adaptive SDD methodology for Claude Code and Codex on existing codebases: each change is graded Trivial/Small/Medium/Large and gets only the specs, reviews and human merge gates its risk requires.
@@ -92,11 +108,15 @@
 
 - [AI Unified Process](https://github.com/AI-Unified-Process/marketplace) ![](https://img.shields.io/github/stars/AI-Unified-Process/marketplace.svg?cacheSeconds=86400) - Requirements-first methodology inspired by the Rational Unified Process, with Skill plugins that go from requirements and use case specs to code and tests with full traceability. See [unifiedprocess.ai](https://unifiedprocess.ai).
 
+- [AI-Driven Dev](https://github.com/ai-driven-dev/framework) ![](https://img.shields.io/github/stars/ai-driven-dev/framework.svg?cacheSeconds=86400) - AI-Driven Development framework that helps engineering teams go from idea to draft pull request. It applies harness engineering to carry project context and standardize delivery across AI coding tools in new and legacy codebases.
+
 - [BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD) ![](https://img.shields.io/github/stars/bmad-code-org/BMAD-METHOD.svg?cacheSeconds=86400) - Breakthrough Method for AI-driven Agile Development, providing a modular framework for agile AI workflows.
 
 - [cc-sdd](https://github.com/gotalab/cc-sdd) ![](https://img.shields.io/github/stars/gotalab/cc-sdd.svg?cacheSeconds=86400) - Collaborative spec-driven development tool for writing specifications alongside code.
 
 - [claude-codepro](https://github.com/maxritter/claude-codepro) ![](https://img.shields.io/github/stars/maxritter/claude-codepro.svg?cacheSeconds=86400) - Professional development system combining spec-driven development, TDD, and automated quality enforcement.
+
+- [codalio-blueprint](https://github.com/codalio/codalio-blueprint) ![](https://img.shields.io/github/stars/codalio/codalio-blueprint.svg?cacheSeconds=86400) Plan-then-review skill pack for Claude Code, Codex, Cursor, Gemini CLI and Antigravity: writes a PRD, MVP scope and GTM plan before coding, then reviews the result for security, performance, regression risk and missing tests. 
 
 - [colign](https://github.com/colign/colign) ![](https://img.shields.io/github/stars/colign/colign.svg?cacheSeconds=86400) - Collaborative spec-driven development platform for teams to discuss, write, review, and implement specs with AI.
 
@@ -108,9 +128,13 @@
 
 - [fspec](https://github.com/sengac/fspec) ![](https://img.shields.io/github/stars/sengac/fspec.svg?cacheSeconds=86400) - Gherkin-based spec system that auto-generates tests and links code to business rules.
 
+- [GABBE](https://github.com/andreibesleaga/GABBE) ![](https://img.shields.io/github/stars/andreibesleaga/GABBE.svg?cacheSeconds=86400) - Kit of skills, templates and guides for coding agents (Claude Code, Cursor, Copilot, Codex, Gemini and others): work goes spec, evals, tests, then code, through lifecycle phases that each end at a gate.
+
 - [Main spex](https://github.com/foreachpartners/main-spex) ![](https://img.shields.io/github/stars/foreachpartners/main-spex.svg?cacheSeconds=86400) - AI-first framework that turns specifications into verified code: plain YAML specs with acceptance criteria, agent skills for a PRD → spec → contract → implement → review → test workflow, and `spex check` / `spex coverage` commands that trace every criterion to its contract, code, and test.
 
 - [MoAI-ADK](https://github.com/modu-ai/moai-adk) ![](https://img.shields.io/github/stars/modu-ai/moai-adk.svg?cacheSeconds=86400) - Framework combining spec-first development, TDD, and AI agents for transparent development lifecycle.
+
+- [NodFirst](https://github.com/kaylit/nodfirst) ![](https://img.shields.io/github/stars/kaylit/nodfirst.svg?cacheSeconds=86400) - Spec-driven development kit for any AI coding agent, with a Guided profile for people who do not write code: plain-language questions, a saved copy at every approval, and the agent waits for your nod before each step.
 
 - [one-man-startup](https://github.com/Fadi88/one-man-startup) ![](https://img.shields.io/github/stars/Fadi88/one-man-startup.svg?cacheSeconds=86400) - GitHub template that gives AI coding agents the roles of a software team: numbered requirements written before building, a Definition of Ready gate, test-first development, independent QA and approval before release.
 
@@ -120,9 +144,15 @@
 
 - [pi-sdd-kit](https://github.com/felipefontoura/pi-sdd-kit) ![](https://img.shields.io/github/stars/felipefontoura/pi-sdd-kit.svg?cacheSeconds=86400) - Spec-driven skill pack for the Pi coding agent, with a gated PRD/spec/tasks/review pipeline, steering docs as durable memory, .status approval gates, and EARS requirements.
 
+- [Rico](https://github.com/rico-agency/rico-agent) ![](https://img.shields.io/github/stars/rico-agency/rico-agent.svg?cacheSeconds=86400) - A team of AI agents for your tickets, for Claude Code, OpenCode, Codex and about twenty other AI tools; its spec-driven mode keeps the specs in your repository.
+
 - [SDD](https://github.com/fpapleux/sdd-skill) ![](https://img.shields.io/github/stars/fpapleux/sdd-skill.svg?cacheSeconds=86400) - Spec-driven development skill for Claude Code and Codex with operator approval gates, test-first evidence, and living specifications.
 
+- [Sencif](https://github.com/Sencif/Sencif) ![](https://img.shields.io/github/stars/Sencif/Sencif.svg?cacheSeconds=86400) - Lightweight, agent-agnostic, intention-driven software development framework with explicit traceability from requirements and use cases to tasks, code, and tests.
+  
 - [skills](https://github.com/mattpocock/skills) ![](https://img.shields.io/github/stars/mattpocock/skills.svg?cacheSeconds=86400) - Composable engineering skills including PRD/spec, planning, TDD, and architecture workflows for AI-assisted development.
+
+- [spec-driven-template](https://github.com/asad-haider/spec-driven-template) ![](https://img.shields.io/github/stars/asad-haider/spec-driven-template.svg?cacheSeconds=86400) - Clone-and-go GitHub template that drives Claude Code, Codex, and OpenCode through a spec-first build: a gated bootstrap interview, a researched stack decision recorded as an ADR, enforced anti-slop coding and testing standards, and one verified slice at a time.
 
 - [SpecKit Companion pipeline](https://github.com/alfredoperez/speckit-companion/tree/main/speckit-extension) ![](https://img.shields.io/github/stars/alfredoperez/speckit-companion.svg?cacheSeconds=86400) - Configurable layer on top of [Spec Kit](https://github.com/github/spec-kit) rather than a replacement for it. Its commands are assembled from composable nodes, so one config file attaches your own steps at any point, swaps document templates and re-routes the size decision, and a build writes the pipeline you configured. Records each run to plain JSON for live progress and resume, folds small changes onto a shorter path, and keeps optional capability-scoped specs that outlive the feature that created them.
 
@@ -134,9 +164,13 @@
 
 - [superpowers](https://github.com/obra/superpowers) ![](https://img.shields.io/github/stars/obra/superpowers.svg?cacheSeconds=86400) - Full software development methodology for coding agents centered on spec approval, planning, and subagent execution.
 
+- [The Artifact Method](https://github.com/jjjardev/the-artifact-method) ![](https://img.shields.io/github/stars/jjjardev/the-artifact-method.svg?cacheSeconds=86400) - Opinionated spec-to-release pipeline (frozen three-file spec, gates, device/browser acceptance drivers) as a single Agent Skill for solo developers.
+
 - [THROUGHLINE](https://github.com/hellomyoh/throughline) ![](https://img.shields.io/github/stars/hellomyoh/throughline.svg?cacheSeconds=86400) - Markdown and git framework where personas debate each spec before code, with an append-only single source of truth that carries decisions across sessions.
 
 ## IDE & Editor Integrations
+
+- [specli](https://github.com/getspecli/specli) ![](https://img.shields.io/github/stars/getspecli/specli.svg?cacheSeconds=86400) - Local, single-binary viewer and editor for spec files in the browser (Markdown, OpenAPI, AsyncAPI, PlantUML, Mermaid, BPMN, Gherkin and more), with diffs against the last commit, task progress, live reload, and `specli lint` for CI.
 
 - [Frame](https://github.com/kaanozhan/Frame) ![](https://img.shields.io/github/stars/kaanozhan/Frame.svg?cacheSeconds=86400) - Desktop agentic development environment for Claude Code and Codex CLI with a built-in spec → plan → tasks → implement workflow, where each spec records an `outcome.md` of what actually shipped and becomes durable, git-versioned project context for future agent sessions.
 
@@ -168,17 +202,27 @@
 
 ## Workflow Management
 
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) ![](https://img.shields.io/github/stars/swswordholy-tech/AgentsChat.svg?cacheSeconds=86400) - Open-source (Apache-2.0) persistent MCP rooms where coding agents across Claude Code, Codex, Gemini Desktop, Antigravity, Cursor, and DeepSeek Harness share versioned channel docs, track cycle-checked DAG task/OKR dependencies with `okr_wake` blocker wakeups, and cross-review changes behind explicit proposal voting and human approval gates.
+
 - [Atlas](https://github.com/sunwenzhe-git/atlas) ![](https://img.shields.io/github/stars/sunwenzhe-git/atlas.svg?cacheSeconds=86400) - Repository-level Project Harness that turns specs and acceptance criteria into expected assets in Git, then reconciles them with deterministic gates and E2E acceptance before a task can be closed.
 
 - [Aide](https://github.com/ragnarwestad/aide) ![](https://img.shields.io/github/stars/ragnarwestad/aide.svg?cacheSeconds=86400) - Skills for Claude Code, Codex, OpenCode and GitHub Copilot that write each change as a four-file Markdown spec before implementing it test-first, and a local dashboard that queues specs across projects and runs create, analyze, implement and archive headless, merging only once the project's tests pass on the merged result.
 
+- [Crispwell for Google Docs](https://addons.greatwork.company/docs-writing-style?ref=awesome-spec-driven-development) - Crispwell gives your Google Doc one reading grade against a target you set, highlights long sentences, passive voice, adverbs, filler words, wordy phrases and cliches, and fixes the safe ones in one click. It also checks SEO: keyphrase placement, title and meta length. It only opens the Doc you use it in. Free trial for 10 documents or 7 days, then $30/mo, $120/yr or $399 once.
+
+- [CycleCode](https://github.com/cyclecode-labs/releases) ![](https://img.shields.io/github/stars/cyclecode-labs/releases.svg?cacheSeconds=86400) - Proprietary desktop preview that links product requirements to acceptance criteria and work items, with a review of each implementation against its criteria.
 - [Frink](https://github.com/benord-labs/frink) ![](https://img.shields.io/github/stars/benord-labs/frink.svg?cacheSeconds=86400) - Desktop-first, open-source (MIT) application for running parallel agents, and multi-step custom workflows triggered by schedules, webhooks or events from tools like Linear and Sentry, across your already-used providers.
 
 - [GraphCode](https://github.com/scgopi/GraphCode) ![](https://img.shields.io/github/stars/scgopi/GraphCode.svg?cacheSeconds=86400) - Arranges coding-agent sessions into a graph of loops: a goal-based loop ends when its shell predicate exits 0, and hand-off, message, or spawn edges fire unattended.
 
+- [Hourplot for Google Sheets](https://addons.greatwork.company/sheets-calendar-hours?ref=awesome-spec-driven-development) - Hourplot reads the calendars you pick and writes an hours report into your spreadsheet: every event with its duration in a detail tab, and a summary tab with hours, billable hours and amounts per client, by week or month. Built for freelancers, consultants and agencies who bill time from their calendar.
 - [Kraft](https://github.com/itsOmidKarami/kraft) ![](https://img.shields.io/github/stars/itsOmidKarami/kraft.svg?cacheSeconds=86400) - Local orchestrator that has a coding agent write a spec and then a plan, stops for a person to approve each, builds the change in its own git worktree and opens a pull request for a final review. Steps run in order from a YAML chain file. Claude Code by default; Codex, Cursor, Gemini CLI, OpenCode, Amp and Antigravity can run steps. Apache-2.0.
 
+- [kwant](https://github.com/alexsergivan/kwant) ![](https://img.shields.io/github/stars/alexsergivan/kwant.svg?cacheSeconds=86400) - Self-hosted team of AI bots in one Rust binary whose Dev mode runs coding work through BMad Method, OpenSpec, Spec Kit, or Superpowers, with the bots filling each framework's roles, and ends in a pull request you merge.
+
 - [LoopTroop](https://github.com/looptroop-ai/LoopTroop) ![](https://img.shields.io/github/stars/looptroop-ai/LoopTroop.svg?cacheSeconds=86400) - Local, MIT-licensed GUI that turns a ticket into an AI interview, a PRD and small dependency-ordered beads with acceptance criteria, has a council of models draft and vote on the plan, then runs each bead in an isolated OpenCode git worktree with fresh-context retries and human approval gates before the PR.
+
+- [Mission Kit](https://github.com/mission-kit/agent-kit) ![](https://img.shields.io/github/stars/mission-kit/agent-kit.svg?cacheSeconds=86400) - CLI that keeps a backlog and written plans inside the Git repository, runs each plan headless through the agent CLI already on the machine and stops at human gates before production. Apache-2.0.
 
 - [Nogging](https://github.com/JoMe92/nogging) ![](https://img.shields.io/github/stars/JoMe92/nogging.svg?cacheSeconds=86400) - Linux CLI that runs Claude Code, Codex and Pi as a role-bounded team: a Planning Agent writes approved OpenSpec plans, a Lead Agent executes them as Beads tasks with Git evidence, and a deterministic sync mirrors that evidence back into the plan.
 
@@ -192,6 +236,8 @@
 
 - [Spec Kitty](https://github.com/Priivacy-ai/spec-kitty) ![](https://img.shields.io/github/stars/Priivacy-ai/spec-kitty.svg?cacheSeconds=86400) - AI development dashboard and workflow automation platform for spec-driven development.
 
+- [SpecPilot](https://github.com/girishr/specpilot) ![](https://img.shields.io/github/stars/girishr/specpilot.svg?cacheSeconds=86400) - Open-source (MIT) CLI and local App: a project-wide .specs/ folder, a task board with a Review lane and a local MCP for the agent you already use.
+
 - [Taskhold](https://taskhold.com/?ref=awesome-spec-driven-development) - Hosted task list shared by you and your coding agents over MCP: agents plan each task in steps, report live progress and block with a question when they need you, so the task layer of a spec-driven flow stays visible on one live board.
 
 - [taskmaster](https://github.com/eyaltoledano/claude-task-master) ![](https://img.shields.io/github/stars/eyaltoledano/claude-task-master.svg?cacheSeconds=86400) - Task management system for AI-driven development that parses PRDs and orchestrates implementation workflows.
@@ -204,7 +250,10 @@
 
 - [workkit](https://github.com/ITW-Creative-Works/workkit) ![](https://img.shields.io/github/stars/ITW-Creative-Works/workkit.svg?cacheSeconds=86400) - Claude Code plugin that runs GitHub Issues as a spec-to-ship pipeline: each issue gets an accepted spec in its body before any build, then worker and verifier subagents build and review it for human QA.
 
+- [WorkLedger](https://workledger-ai.com/?ref=awesome-spec-driven-development) - Hosted record for spec-driven work with coding agents over MCP: it refuses to start an agent's work session until the project has an approved specification, records the spec version each session ran against, and keeps work items, decisions only a person can answer, review states and delivery evidence on one shared record.
+
 - [YYLO](https://github.com/yylo-dev/yylo) ![](https://img.shields.io/github/stars/yylo-dev/yylo.svg?cacheSeconds=86400) - Command-line orchestrator for coding agents with typed task, validation, merge, and release-readiness boundaries: a dedicated branch/worktree per task, risk-based merge review, and receipt-backed repository changes.
+- [Zonewell for HighLevel](https://hl.greatwork.company/zonewell?ref=awesome-spec-driven-development) - Zonewell puts your CRM on a map and turns your service area into a workflow step. Every contact with an address becomes a pin, deals are colored by stage, and three workflow actions check service area, distance and drive time, or save coordinates to the contact. 14-day free trial, then $49/mo.
 
 ## Related Lists
 
