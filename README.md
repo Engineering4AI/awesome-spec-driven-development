@@ -205,6 +205,7 @@
 - [workkit](https://github.com/ITW-Creative-Works/workkit) ![](https://img.shields.io/github/stars/ITW-Creative-Works/workkit.svg?cacheSeconds=86400) - Claude Code plugin that runs GitHub Issues as a spec-to-ship pipeline: each issue gets an accepted spec in its body before any build, then worker and verifier subagents build and review it for human QA.
 
 - [YYLO](https://github.com/yylo-dev/yylo) ![](https://img.shields.io/github/stars/yylo-dev/yylo.svg?cacheSeconds=86400) - Command-line orchestrator for coding agents with typed task, validation, merge, and release-readiness boundaries: a dedicated branch/worktree per task, risk-based merge review, and receipt-backed repository changes.
+- [Zonewell for HighLevel](https://hl.greatwork.company/zonewell?ref=awesome-spec-driven-development) - Zonewell puts your CRM on a map and turns your service area into a workflow step. Every contact with an address becomes a pin, deals are colored by stage, and three workflow actions check service area, distance and drive time, or save coordinates to the contact. 14-day free trial, then $49/mo.
 
 ## Related Lists
 
