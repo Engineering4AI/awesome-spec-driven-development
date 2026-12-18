@@ -42,6 +42,8 @@
 
 - [adversarial-spec](https://github.com/zscole/adversarial-spec) ![](https://img.shields.io/github/stars/zscole/adversarial-spec.svg?cacheSeconds=86400) - Iteratively refines product specifications by facilitating a debate among multiple LLMs.
 
+- [AgentLock Harness](https://github.com/yjfkpyu/AgentLock-Harness) ![](https://img.shields.io/github/stars/yjfkpyu/AgentLock-Harness.svg?cacheSeconds=86400) - Zero-dependency Node.js guardrails for Claude Code, Codex, Gemini, Cursor & Copilot with lightweight 2-file `alh change` workflows (lazy `SPEC.md` crystallization), 5-layer doc-code anti-drift, 6-host rule compilation, offline Web UI, and token ablation eval.
+
 - [AI-DLC templates](https://github.com/OrgSignals/ai-dlc-templates) ![](https://img.shields.io/github/stars/OrgSignals/ai-dlc-templates.svg?cacheSeconds=86400) - Markdown templates for teams that build with coding agents: living PRD, decision record, technical spec with acceptance criteria and out-of-scope list, approval-gate checklist, agent handoff, PR intent review, test plan from spec and release feedback, plus setup lines for CLAUDE.md, Cursor rules and AGENTS.md.
 
 - [Archcore](https://github.com/archcore-ai/archcore) ![](https://img.shields.io/github/stars/archcore-ai/archcore.svg?cacheSeconds=86400) - Spec-driven development and context engineering for Claude Code, Cursor, Codex, and GitHub Copilot — backed by project context in Git.
