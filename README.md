@@ -24,6 +24,8 @@
 
 - [What Is Spec-Driven Development? A Practitioner's Guide](https://felipefontoura.com/articles/what-is-spec-driven-development) - Practitioner guide to SDD: what a spec is, the four pillars, the EARS format, a full worked spec, and when to skip it.
 
+- [Why Claude Code Felt Dumber Than Codex (It Wasn't the Model)](https://mm7382.github.io/pec-ai-agent-training/journal-why-claude-code-felt-dumber.html) - Practitioner post: comparing CLAUDE.md and AGENTS.md showed one agent had a discuss-and-spec-before-implementing gate and the other didn't; adding the gate and a hook to enforce it.
+
 -  [What is spec-driven development?](https://specpilot.dev/why-sdd) - The five-step workflow, an example spec, how SDD differs from vibe coding and TDD, and a table of SDD tools.
 
 ## Standards
