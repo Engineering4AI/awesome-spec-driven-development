@@ -86,6 +86,8 @@
 
 - [vibe-coding-prompt-template](https://github.com/KhazP/vibe-coding-prompt-template) ![](https://img.shields.io/github/stars/KhazP/vibe-coding-prompt-template.svg?cacheSeconds=86400) - Staged prompts and a CLI that produce a PRD, a technical design, and AGENTS.md before implementation begins.
 
+- [Workplan Studio](https://stitchlabai.space/workplan-studio) - Converts mobile app workplans into milestone specifications, draft EARS acceptance criteria and handoff files for coding agents. Free first-milestone preview; full access is paid.
+
 ## Development Frameworks
 
 - [Adaptive Agentic SDD](https://github.com/seok-jun/adaptive-agentic-sdd) ![](https://img.shields.io/github/stars/seok-jun/adaptive-agentic-sdd.svg?cacheSeconds=86400) - Risk-adaptive SDD methodology for Claude Code and Codex on existing codebases: each change is graded Trivial/Small/Medium/Large and gets only the specs, reviews and human merge gates its risk requires.
