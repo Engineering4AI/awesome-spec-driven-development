@@ -42,6 +42,8 @@
 
 - [adversarial-spec](https://github.com/zscole/adversarial-spec) ![](https://img.shields.io/github/stars/zscole/adversarial-spec.svg?cacheSeconds=86400) - Iteratively refines product specifications by facilitating a debate among multiple LLMs.
 
+- [Agent Roundtable](https://github.com/amirrezaardebili/agent-roundtable) ![](https://img.shields.io/github/stars/amirrezaardebili/agent-roundtable.svg?cacheSeconds=86400) - Local-first, read-only review kit for coding agents to compare specification alternatives, surface dissent and evidence gaps, and propose acceptance tests before implementation; local roster and report UI, optional consented model APIs. MIT.
+
 - [AgentLock Harness](https://github.com/yjfkpyu/AgentLock-Harness) ![](https://img.shields.io/github/stars/yjfkpyu/AgentLock-Harness.svg?cacheSeconds=86400) - Zero-dependency Node.js guardrails for Claude Code, Codex, Gemini, Cursor & Copilot with lightweight 2-file `alh change` workflows (lazy `SPEC.md` crystallization), 5-layer doc-code anti-drift, 6-host rule compilation, offline Web UI, and token ablation eval.
 
 - [AI-DLC templates](https://github.com/OrgSignals/ai-dlc-templates) ![](https://img.shields.io/github/stars/OrgSignals/ai-dlc-templates.svg?cacheSeconds=86400) - Markdown templates for teams that build with coding agents: living PRD, decision record, technical spec with acceptance criteria and out-of-scope list, approval-gate checklist, agent handoff, PR intent review, test plan from spec and release feedback, plus setup lines for CLAUDE.md, Cursor rules and AGENTS.md.
