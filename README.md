@@ -168,6 +168,8 @@
 
 - [superpowers](https://github.com/obra/superpowers) ![](https://img.shields.io/github/stars/obra/superpowers.svg?cacheSeconds=86400) - Full software development methodology for coding agents centered on spec approval, planning, and subagent execution.
 
+- [TDLE (Truth-Driven Lifecycle Engineering)](https://github.com/HugoSkylight/truth-driven-lifecycle-engineering) ![](https://img.shields.io/github/stars/HugoSkylight/truth-driven-lifecycle-engineering.svg?cacheSeconds=86400) - Zero-lock-in spec-driven development and AI engineering governance framework for Claude Code, Codex, and OpenCode: progressive 4-tier adoption (from zero docs or a single 25-line black-box contract to full L1-L4 SSOT), mechanical anti-fake-green verification (`ssot-lint` via Go AST and `ast-grep`), stateless cross-model peer review (`ssotctl peer`), and subtraction-first session retro (`retro`). MIT.
+
 - [The Artifact Method](https://github.com/jjjardev/the-artifact-method) ![](https://img.shields.io/github/stars/jjjardev/the-artifact-method.svg?cacheSeconds=86400) - Opinionated spec-to-release pipeline (frozen three-file spec, gates, device/browser acceptance drivers) as a single Agent Skill for solo developers.
 
 - [THROUGHLINE](https://github.com/hellomyoh/throughline) ![](https://img.shields.io/github/stars/hellomyoh/throughline.svg?cacheSeconds=86400) - Markdown and git framework where personas debate each spec before code, with an append-only single source of truth that carries decisions across sessions.
