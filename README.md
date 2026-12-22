@@ -148,6 +148,8 @@
 
 - [pi-sdd-kit](https://github.com/felipefontoura/pi-sdd-kit) ![](https://img.shields.io/github/stars/felipefontoura/pi-sdd-kit.svg?cacheSeconds=86400) - Spec-driven skill pack for the Pi coding agent, with a gated PRD/spec/tasks/review pipeline, steering docs as durable memory, .status approval gates, and EARS requirements.
 
+- [repository-standards](https://github.com/repository-standards/core) ![](https://img.shields.io/github/stars/repository-standards/core.svg?cacheSeconds=86400) - Framework that keeps living specs, decision records and the backlog in the repository, with agent skills for each step from specify to reconcile and a guard that flags code changed without its spec.
+
 - [Rico](https://github.com/rico-agency/rico-agent) ![](https://img.shields.io/github/stars/rico-agency/rico-agent.svg?cacheSeconds=86400) - A team of AI agents for your tickets, for Claude Code, OpenCode, Codex and about twenty other AI tools; its spec-driven mode keeps the specs in your repository.
 
 - [SDD](https://github.com/fpapleux/sdd-skill) ![](https://img.shields.io/github/stars/fpapleux/sdd-skill.svg?cacheSeconds=86400) - Spec-driven development skill for Claude Code and Codex with operator approval gates, test-first evidence, and living specifications.
