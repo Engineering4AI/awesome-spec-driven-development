@@ -172,6 +172,8 @@
 
 - [THROUGHLINE](https://github.com/hellomyoh/throughline) ![](https://img.shields.io/github/stars/hellomyoh/throughline.svg?cacheSeconds=86400) - Markdown and git framework where personas debate each spec before code, with an append-only single source of truth that carries decisions across sessions.
 
+- [TraceSpec](https://github.com/knrl/tracespec) ![](https://img.shields.io/github/stars/knrl/tracespec.svg?cacheSeconds=86400) - Claude Code skill for changes to existing projects: numbered rules and acceptance criteria that you approve once, tests and code written by separate agents, and a deterministic checker that links every rule to its tests and code and reports drift.
+
 ## IDE & Editor Integrations
 
 - [specli](https://github.com/getspecli/specli) ![](https://img.shields.io/github/stars/getspecli/specli.svg?cacheSeconds=86400) - Local, single-binary viewer and editor for spec files in the browser (Markdown, OpenAPI, AsyncAPI, PlantUML, Mermaid, BPMN, Gherkin and more), with diffs against the last commit, task progress, live reload, and `specli lint` for CI.
