@@ -214,6 +214,8 @@
 
 - [CodeMySpec](https://github.com/Code-My-Spec/workflow) ![](https://img.shields.io/github/stars/Code-My-Spec/workflow.svg?cacheSeconds=86400) - Open source loop that runs coding agents one story at a time through build, certification, review, demo, approval and CI.
 
+- [Coppice](https://github.com/fertile-org/coppice) ![](https://img.shields.io/github/stars/fertile-org/coppice.svg?cacheSeconds=86400) - Local desktop app for multi-agent coding: a PM agent writes the plan for each ticket, nothing gets built until you approve it, and you review the diff in the app.
+
 - [Crispwell for Google Docs](https://addons.greatwork.company/docs-writing-style?ref=awesome-spec-driven-development) - Crispwell gives your Google Doc one reading grade against a target you set, highlights long sentences, passive voice, adverbs, filler words, wordy phrases and cliches, and fixes the safe ones in one click. It also checks SEO: keyphrase placement, title and meta length. It only opens the Doc you use it in. Free trial for 10 documents or 7 days, then $30/mo, $120/yr or $399 once.
 
 - [CycleCode](https://github.com/cyclecode-labs/releases) ![](https://img.shields.io/github/stars/cyclecode-labs/releases.svg?cacheSeconds=86400) - Proprietary desktop preview that links product requirements to acceptance criteria and work items, with a review of each implementation against its criteria.
