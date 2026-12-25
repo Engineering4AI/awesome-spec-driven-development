@@ -60,6 +60,8 @@
 
 - [DriftWire](https://github.com/Haswell119/driftwire) ![](https://img.shields.io/github/stars/Haswell119/driftwire.svg?cacheSeconds=86400) - CLI that detects API contract drift: validate a live API against its OpenAPI spec, or diff two spec versions for breaking changes.
 
+- [Grove](https://grovehq.com) - Product management software for startups where the spec comes out of the decisions: a founder, developer, designer or anyone else close to the customer brings an idea, Grove asks the hard questions and checks it against the company's strategy, and the answers become the requirements, designs and outcomes that coding agents build from, with no tickets to split or keep in sync.
+
 - [gsd-core](https://github.com/open-gsd/gsd-core) ![](https://img.shields.io/github/stars/open-gsd/gsd-core.svg?cacheSeconds=86400) - Light-weight meta-prompting, context engineering, and spec-driven development system for AI coding agents.
 
 - [idea-to-blueprint](https://github.com/iniesohidham/idea-to-blueprint) ![](https://img.shields.io/github/stars/iniesohidham/idea-to-blueprint.svg?cacheSeconds=86400) - Agent skill for Claude Code, Codex and claude.ai that turns a raw idea into one evidence-backed build spec (web-researched stack with pinned versions, epics, Given/When/Then acceptance criteria, tests), then has the agent build one epic per fresh session.
