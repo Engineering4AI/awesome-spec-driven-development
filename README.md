@@ -114,7 +114,7 @@
 
 - [AI-Driven Dev](https://github.com/ai-driven-dev/framework) ![](https://img.shields.io/github/stars/ai-driven-dev/framework.svg?cacheSeconds=86400) - AI-Driven Development framework that helps engineering teams go from idea to draft pull request. It applies harness engineering to carry project context and standardize delivery across AI coding tools in new and legacy codebases.
 
-- [BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD) ![](https://img.shields.io/github/stars/bmad-code-org/BMAD-METHOD.svg?cacheSeconds=86400) - Breakthrough Method for AI-driven Agile Development, providing a modular framework for agile AI workflows.
+- [AKILI-SPECS](https://github.com/JuankCadavid/akili-specs) ![](https://img.shields.io/github/stars/JuankCadavid/akili-specs.svg?cacheSeconds=86400) - MIT-licensed spec-driven development CLI and skill set for Claude Code, Cursor, Codex, OpenCode, Antigravity and Grok. It keeps project context, specs, tests and validation in repository files. Also on [npm](https://www.npmjs.com/package/akili-specs).  - [BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD) ![](https://img.shields.io/github/stars/bmad-code-org/BMAD-METHOD.svg?cacheSeconds=86400) - Breakthrough Method for AI-driven Agile Development, providing a modular framework for agile AI workflows.
 
 - [cc-sdd](https://github.com/gotalab/cc-sdd) ![](https://img.shields.io/github/stars/gotalab/cc-sdd.svg?cacheSeconds=86400) - Collaborative spec-driven development tool for writing specifications alongside code.
 
