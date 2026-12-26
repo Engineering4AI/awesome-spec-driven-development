@@ -212,6 +212,8 @@
 
 - [Aide](https://github.com/ragnarwestad/aide) ![](https://img.shields.io/github/stars/ragnarwestad/aide.svg?cacheSeconds=86400) - Skills for Claude Code, Codex, OpenCode and GitHub Copilot that write each change as a four-file Markdown spec before implementing it test-first, and a local dashboard that queues specs across projects and runs create, analyze, implement and archive headless, merging only once the project's tests pass on the merged result.
 
+- [Alook](https://alook.ai/multiplayer-ai) ![](https://img.shields.io/github/stars/alookai/alook.svg?cacheSeconds=86400) - Open-source (Apache-2.0) multiplayer team workspace where teammates connect local Claude Code, Codex, OpenCode, and Gemini CLI agents into shared channels with explicit `@mention` handoffs, human-in-the-loop reviews, and zero token markup.
+
 - [CodeMySpec](https://github.com/Code-My-Spec/workflow) ![](https://img.shields.io/github/stars/Code-My-Spec/workflow.svg?cacheSeconds=86400) - Open source loop that runs coding agents one story at a time through build, certification, review, demo, approval and CI.
 
 - [Crispwell for Google Docs](https://addons.greatwork.company/docs-writing-style?ref=awesome-spec-driven-development) - Crispwell gives your Google Doc one reading grade against a target you set, highlights long sentences, passive voice, adverbs, filler words, wordy phrases and cliches, and fixes the safe ones in one click. It also checks SEO: keyphrase placement, title and meta length. It only opens the Doc you use it in. Free trial for 10 documents or 7 days, then $30/mo, $120/yr or $399 once.
