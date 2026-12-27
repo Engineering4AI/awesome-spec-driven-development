@@ -78,6 +78,7 @@
 
 - [openspec-scaffold](https://github.com/ciliyun007/openspec-scaffold) ![](https://img.shields.io/github/stars/ciliyun007/openspec-scaffold.svg?cacheSeconds=86400) - CLI that writes the four OpenSpec change files (proposal, spec, design, tasks) for you.
 
+- [PeerSpec](https://peerspec.byintent.dev/) - Desktop app for reviewing Markdown specs with teammates and coding agents. Discussions stay attached to the relevant passages.
 - [punchtape](https://github.com/neurophant/punchtape) ![](https://img.shields.io/github/stars/neurophant/punchtape.svg?cacheSeconds=86400) - External state machine that locks your words as demands, has the agent write checks beside the code, and seals the finish with a checksum only when the machine's own runs pass. Any agent, offline, MIT. 
 
 - [quint-code](https://github.com/m0n0x41d/quint-code) ![](https://img.shields.io/github/stars/m0n0x41d/quint-code.svg?cacheSeconds=86400) - Structured reasoning framework for AI coding tools implementing hypothesis-driven spec development with automated design rationale records.
