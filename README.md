@@ -16,6 +16,8 @@
 
 - [Requirement coverage vs test coverage](https://postcodeengineering.com/requirement-coverage/) - Why test coverage misses unimplemented acceptance criteria, and how to measure requirement coverage deterministically without an LLM. (Chinese)
 
+- [Spec-driven development example with Claude Code](https://github.com/cxfshelter/spec-driven-development-example) - One feature from a one-sentence request to tested code, with all 14 prompts, Claude's answers and a commit for each step, plus two runs of the same request without a spec.
+
 - [Spec-Driven Development: the book](https://github.com/felipefontoura/spec-driven-development-book) - Free open book on SDD with AI agents (EN, pt-BR), with an SDD kit for Claude Code.
 
 - [Spec-first development: brainstorm, spec, plan, implement](https://aiarch.dev/workflows/spec-first-development) - Workflow for writing the spec before an agent codes, with the artifact each step produces, common pitfalls, and an as-built example from the author's own repo.
@@ -79,6 +81,9 @@
 - [openspec-scaffold](https://github.com/ciliyun007/openspec-scaffold) ![](https://img.shields.io/github/stars/ciliyun007/openspec-scaffold.svg?cacheSeconds=86400) - CLI that writes the four OpenSpec change files (proposal, spec, design, tasks) for you.
 
 - [PeerSpec](https://peerspec.byintent.dev/) - Desktop app for reviewing Markdown specs with teammates and coding agents. Discussions stay attached to the relevant passages.
+
+- [PlanClue plan plugin](https://github.com/cxfshelter/planclue-plugin) ![](https://img.shields.io/github/stars/cxfshelter/planclue-plugin.svg?cacheSeconds=86400) - Free Claude Code plugin that lists what a request leaves open, asks once, and then writes a plan.md, spec or PRD you can review before any code.
+
 - [punchtape](https://github.com/neurophant/punchtape) ![](https://img.shields.io/github/stars/neurophant/punchtape.svg?cacheSeconds=86400) - External state machine that locks your words as demands, has the agent write checks beside the code, and seals the finish with a checksum only when the machine's own runs pass. Any agent, offline, MIT. 
 
 - [quint-code](https://github.com/m0n0x41d/quint-code) ![](https://img.shields.io/github/stars/m0n0x41d/quint-code.svg?cacheSeconds=86400) - Structured reasoning framework for AI coding tools implementing hypothesis-driven spec development with automated design rationale records.
