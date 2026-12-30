@@ -14,6 +14,8 @@
 
 - [Internal tool blueprints](https://github.com/samclaassen/internal-tool-blueprints) - 37 worked example specs for internal business tools (data model, numbered rules with worked examples, seed data, phased prompts and acceptance checks), 13 of them build-tested with the spec gaps each build exposed.
 
+- [My OpenSpec workflow with Claude Code: from Jira ticket to merged PR](https://nomagic.dev/posts/agent-workflow/) - Practitioner post: eight stages built on OpenSpec (plan, plan review, code, code review, fixes, browser test, PR, archive), with a diagram of who does what at each one.
+
 - [Requirement coverage vs test coverage](https://postcodeengineering.com/requirement-coverage/) - Why test coverage misses unimplemented acceptance criteria, and how to measure requirement coverage deterministically without an LLM. (Chinese)
 
 - [Spec-driven development example with Claude Code](https://github.com/cxfshelter/spec-driven-development-example) - One feature from a one-sentence request to tested code, with all 14 prompts, Claude's answers and a commit for each step, plus two runs of the same request without a spec.
@@ -55,6 +57,8 @@
 - [Cage](https://github.com/vitalik1921/cage) ![](https://img.shields.io/github/stars/vitalik1921/cage.svg?cacheSeconds=86400) - Deterministic contract harness for TypeScript that keeps specifications, implementations, tests, and agent review state in sync.
 
 - [Cascade V3](https://github.com/nodaysidle/nodaysidle-cascade-v3) ![](https://img.shields.io/github/stars/nodaysidle/nodaysidle-cascade-v3.svg?cacheSeconds=86400) - Compiles a software idea into five locked markdown contracts (PRD, ARD, TRD, TASKS, AGENTS) with stable IDs.
+
+- [converging-review](https://github.com/cppmyjob/converging-review) ![](https://img.shields.io/github/stars/cppmyjob/converging-review.svg?cacheSeconds=86400) - Claude Code skill that checks a plan or an OpenSpec change before any code is written: four reviewers look for different kinds of mistakes, every finding is checked against the code, and the rounds repeat until there's nothing left to fix.
 
 - [DESIGN:OS Studio](https://github.com/jangtrinh/design-os-studio) ![](https://img.shields.io/github/stars/jangtrinh/design-os-studio.svg?cacheSeconds=86400) - Free, source-available (PolyForm Shield) interface design tool in Rust where coding agents write declarative `NodeSpec` JSON screen specs and apply them with `--apply-spec`.
 
