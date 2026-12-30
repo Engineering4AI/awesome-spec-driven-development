@@ -72,6 +72,8 @@
 
 - [lean-spec](https://github.com/codervisor/lean-spec) ![](https://img.shields.io/github/stars/codervisor/lean-spec.svg?cacheSeconds=86400) - Lightweight framework for focused specifications under 2,000 tokens designed for humans and AI assistants.
 
+- [LumioAgentSpec](https://github.com/LumioGames/LumioAgentSpec) ![](https://img.shields.io/github/stars/LumioGames/LumioAgentSpec.svg?cacheSeconds=86400) - Multi-agent spec-driven development framework for Claude Code, Codex, Cursor, and OpenCode, with repository-versioned specs, architectural decision records, workflow skills, and cross-agent adversarial review (MIT).
+
 - [MetaSpec](https://github.com/ACNet-AI/MetaSpec) ![](https://img.shields.io/github/stars/ACNet-AI/MetaSpec.svg?cacheSeconds=86400) - Meta-specification framework enabling AI agents to auto-generate spec-driven toolkits.
 
 - [MySpec](https://myspec.dev) - Spec-driven development platform compiling guided developer discovery interviews into deterministic 4-file bundles (`constitution.md`, `requirements.md`, `solution.md`, `tasks.md`) with MCP server integration.
