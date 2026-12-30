@@ -258,6 +258,8 @@
 
 - [SpecPilot](https://github.com/girishr/specpilot) ![](https://img.shields.io/github/stars/girishr/specpilot.svg?cacheSeconds=86400) - Open-source (MIT) CLI and local App: a project-wide .specs/ folder, a task board with a Review lane and a local MCP for the agent you already use.
 
+- [superlite](https://github.com/iha2/superlite) ![](https://img.shields.io/github/stars/iha2/superlite.svg?cacheSeconds=86400) - Open-source (MIT) Claude Code plugin that writes a design and plan, stops for one approval, then builds the tasks with parallel subagents and a final review.
+
 - [swfactory](https://github.com/MarianodelRio/swfactory) ![](https://img.shields.io/github/stars/MarianodelRio/swfactory.svg?cacheSeconds=86400) - Local software factory on Orca: an agent writes a design with acceptance criteria and stops for your approval, then each task is built in its own worktree, every criterion gets recorded evidence, reviews run, and a pull request opens for you to merge. A live board shows and steers features and tasks. Claude Code and Codex. MIT.
 
 - [Taskhold](https://taskhold.com/?ref=awesome-spec-driven-development) - Hosted task list shared by you and your coding agents over MCP: agents plan each task in steps, report live progress and block with a question when they need you, so the task layer of a spec-driven flow stays visible on one live board.
