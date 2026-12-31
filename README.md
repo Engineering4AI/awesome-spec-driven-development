@@ -119,6 +119,7 @@
 - [Unsaid](https://github.com/pzzaworks/unsaid) ![](https://img.shields.io/github/stars/pzzaworks/unsaid.svg?cacheSeconds=86400) - Gives one prompt to several coding agents, or to one agent several times, and lists the decisions the prompt left open.
 
 - [vibe-coding-prompt-template](https://github.com/KhazP/vibe-coding-prompt-template) ![](https://img.shields.io/github/stars/KhazP/vibe-coding-prompt-template.svg?cacheSeconds=86400) - Staged prompts and a CLI that produce a PRD, a technical design, and AGENTS.md before implementation begins.
+- [VibeSpec](https://spec.kalvark.com/?lang=en) - Free, no-sign-in browser tool that turns a vague SaaS idea into a structured spec for AI coding tools: a SPEC.md, a starter schema + RLS.sql, an opening prompt and a pre-launch checklist for login, permissions (RLS) and payments/webhooks.
 
 - [Workplan Studio](https://stitchlabai.space/workplan-studio) - Converts mobile app workplans into milestone specifications, draft EARS acceptance criteria and handoff files for coding agents. Free first-milestone preview; full access is paid.
 
