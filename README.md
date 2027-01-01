@@ -154,6 +154,7 @@
 - [fspec](https://github.com/sengac/fspec) ![](https://img.shields.io/github/stars/sengac/fspec.svg?cacheSeconds=86400) - Gherkin-based spec system that auto-generates tests and links code to business rules.
 
 - [GABBE](https://github.com/andreibesleaga/GABBE) ![](https://img.shields.io/github/stars/andreibesleaga/GABBE.svg?cacheSeconds=86400) - Kit of skills, templates and guides for coding agents (Claude Code, Cursor, Copilot, Codex, Gemini and others): work goes spec, evals, tests, then code, through lifecycle phases that each end at a gate.
+- [IgniteForge](https://github.com/ignitesol/igniteforge) ![](https://img.shields.io/github/stars/ignitesol/igniteforge.svg?cacheSeconds=86400) - Shared skills for Copilot, Codex, and Claude that link acceptance criteria to tests and PR reviews. Each spec records which steps need a separate document and which can stay inline.
 
 - [Lean Spec Kit](https://github.com/marianif/lean-spec-kit) ![](https://img.shields.io/github/stars/marianif/lean-spec-kit.svg?cacheSeconds=86400) - Lean spec-driven development skill for coding agents: one fact per docs file, one active vertical spec, fold-back before closing and a zero-dependency audit. Installs with `npx skills add marianif/lean-spec-kit`.
 
