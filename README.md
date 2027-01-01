@@ -119,6 +119,7 @@
 - [Unsaid](https://github.com/pzzaworks/unsaid) ![](https://img.shields.io/github/stars/pzzaworks/unsaid.svg?cacheSeconds=86400) - Gives one prompt to several coding agents, or to one agent several times, and lists the decisions the prompt left open.
 
 - [vibe-coding-prompt-template](https://github.com/KhazP/vibe-coding-prompt-template) ![](https://img.shields.io/github/stars/KhazP/vibe-coding-prompt-template.svg?cacheSeconds=86400) - Staged prompts and a CLI that produce a PRD, a technical design, and AGENTS.md before implementation begins.
+- [VibeSpec](https://spec.kalvark.com/?lang=en) - Free, no-sign-in browser tool that turns a vague SaaS idea into a structured spec for AI coding tools: a SPEC.md, a starter schema + RLS.sql, an opening prompt and a pre-launch checklist for login, permissions (RLS) and payments/webhooks.
 
 - [Workplan Studio](https://stitchlabai.space/workplan-studio) - Converts mobile app workplans into milestone specifications, draft EARS acceptance criteria and handoff files for coding agents. Free first-milestone preview; full access is paid.
 
@@ -153,8 +154,9 @@
 - [fspec](https://github.com/sengac/fspec) ![](https://img.shields.io/github/stars/sengac/fspec.svg?cacheSeconds=86400) - Gherkin-based spec system that auto-generates tests and links code to business rules.
 
 - [GABBE](https://github.com/andreibesleaga/GABBE) ![](https://img.shields.io/github/stars/andreibesleaga/GABBE.svg?cacheSeconds=86400) - Kit of skills, templates and guides for coding agents (Claude Code, Cursor, Copilot, Codex, Gemini and others): work goes spec, evals, tests, then code, through lifecycle phases that each end at a gate.
-
 - [IgniteForge](https://github.com/ignitesol/igniteforge) ![](https://img.shields.io/github/stars/ignitesol/igniteforge.svg?cacheSeconds=86400) - Shared skills for Copilot, Codex, and Claude that link acceptance criteria to tests and PR reviews. Each spec records which steps need a separate document and which can stay inline.
+
+- [Lean Spec Kit](https://github.com/marianif/lean-spec-kit) ![](https://img.shields.io/github/stars/marianif/lean-spec-kit.svg?cacheSeconds=86400) - Lean spec-driven development skill for coding agents: one fact per docs file, one active vertical spec, fold-back before closing and a zero-dependency audit. Installs with `npx skills add marianif/lean-spec-kit`.
 
 - [Main spex](https://github.com/foreachpartners/main-spex) ![](https://img.shields.io/github/stars/foreachpartners/main-spex.svg?cacheSeconds=86400) - AI-first framework that turns specifications into verified code: plain YAML specs with acceptance criteria, agent skills for a PRD → spec → contract → implement → review → test workflow, and `spex check` / `spex coverage` commands that trace every criterion to its contract, code, and test.
 
@@ -181,6 +183,8 @@
 - [skills](https://github.com/mattpocock/skills) ![](https://img.shields.io/github/stars/mattpocock/skills.svg?cacheSeconds=86400) - Composable engineering skills including PRD/spec, planning, TDD, and architecture workflows for AI-assisted development.
 
 - [spec-driven-template](https://github.com/asad-haider/spec-driven-template) ![](https://img.shields.io/github/stars/asad-haider/spec-driven-template.svg?cacheSeconds=86400) - Clone-and-go GitHub template that drives Claude Code, Codex, and OpenCode through a spec-first build: a gated bootstrap interview, a researched stack decision recorded as an ADR, enforced anti-slop coding and testing standards, and one verified slice at a time.
+
+- [Spec Kit Design System](https://github.com/artursopelnik/spec-kit-design-system) ![](https://img.shields.io/github/stars/artursopelnik/spec-kit-design-system.svg?cacheSeconds=86400) - Extension for [Spec Kit](https://github.com/github/spec-kit) that takes an RFC through spec, plan and implementation, using the components and tokens of your own design system.
 
 - [SpecHatch](https://github.com/ctasca/spechatch) ![](https://img.shields.io/github/stars/ctasca/spechatch.svg?cacheSeconds=86400) - Git-first Spec-Driven Development CLI, native 11-tool MCP server (`full` and 5-tool `core` profiles), Architectural Decision Memory (`DEC-*`), canonical command entrypoints, and multi-IDE rules, skills & sandbox policy compiler with an optional FastAPI team Incubator server. MIT. See [spechatch.dev](https://spechatch.dev).
 
