@@ -90,6 +90,8 @@
 
 - [openspec-scaffold](https://github.com/ciliyun007/openspec-scaffold) ![](https://img.shields.io/github/stars/ciliyun007/openspec-scaffold.svg?cacheSeconds=86400) - CLI that writes the four OpenSpec change files (proposal, spec, design, tasks) for you.
 
+- [Pathmode](https://github.com/pathmodeio/mcp-server) ![](https://img.shields.io/github/stars/pathmodeio/mcp-server.svg?cacheSeconds=86400) - MCP server and CLI for settling the product decisions a request leaves open before a coding agent builds. The agent drafts `intent.md` with a recommendation for each open choice, and a preflight with no model call reports not ready while any choice is open. Runs locally without an account; with a free workspace, you can send a question by link to the person who knows.
+
 - [PeerSpec](https://peerspec.byintent.dev/) - Desktop app for reviewing Markdown specs with teammates and coding agents. Discussions stay attached to the relevant passages.
 
 - [PlanClue plan plugin](https://github.com/cxfshelter/planclue-plugin) ![](https://img.shields.io/github/stars/cxfshelter/planclue-plugin.svg?cacheSeconds=86400) - Free Claude Code plugin that lists what a request leaves open, asks once, and then writes a plan.md, spec or PRD you can review before any code.
