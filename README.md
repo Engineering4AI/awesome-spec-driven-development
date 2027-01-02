@@ -172,6 +172,8 @@
 
 - [pi-sdd-kit](https://github.com/felipefontoura/pi-sdd-kit) ![](https://img.shields.io/github/stars/felipefontoura/pi-sdd-kit.svg?cacheSeconds=86400) - Spec-driven skill pack for the Pi coding agent, with a gated PRD/spec/tasks/review pipeline, steering docs as durable memory, .status approval gates, and EARS requirements.
 
+- [prdmanager](https://github.com/centurionhq/prdmanager) ![](https://img.shields.io/github/stars/centurionhq/prdmanager.svg?cacheSeconds=86400) - Agents made code cheap; knowing what to build, and why, is still hard. prdmanager keeps the whole chain, from business case to commit, so agents build with the reason in front of them and teams see who is working on what instead of colliding. Self-hosted, with a Claude Code plugin. Beta, Apache-2.0.
+
 - [repository-standards](https://github.com/repository-standards/core) ![](https://img.shields.io/github/stars/repository-standards/core.svg?cacheSeconds=86400) - Framework that keeps living specs, decision records and the backlog in the repository, with agent skills for each step from specify to reconcile and a guard that flags code changed without its spec.
 
 - [Rico](https://github.com/rico-agency/rico-agent) ![](https://img.shields.io/github/stars/rico-agency/rico-agent.svg?cacheSeconds=86400) - A team of AI agents for your tickets, for Claude Code, OpenCode, Codex and about twenty other AI tools; its spec-driven mode keeps the specs in your repository.
