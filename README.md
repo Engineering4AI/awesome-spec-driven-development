@@ -8,6 +8,8 @@
 
 ## Introductions
 
+- [AgentCV blueprints](https://github.com/intronode/agentcv-blueprints) - Five MIT-licensed TEAM.md templates for AI agent teams (coding, pull-request review, content, operations, research), each a plain-Markdown spec of the job, roles, what a human decides, rules and cadence, with worked examples of a review gate and a coding team.
+
 - [Awesome Agent Workflows](https://github.com/Richicinschi/awesome-agent-workflows) - 41 copy-paste workflow cards for coding agents, from spec-to-plan and task contracts with scope and stop conditions to verification gates and fresh-context review, plus real failure stories with the guardrail each produced.
 
 - [How to write a good spec for AI agents](https://www.oreilly.com/radar/how-to-write-a-good-spec-for-ai-agents/) - Explores why specifications are becoming the most important skill in the age of AI agents.
